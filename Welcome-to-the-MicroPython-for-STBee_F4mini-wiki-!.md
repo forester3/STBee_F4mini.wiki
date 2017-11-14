@@ -28,7 +28,7 @@ Found DFU: [0483:df11] ver=2200, devnum=14, cfg=1, intf=0, alt=0, name="@Interna
 ~~~
 Then write the downloaded firmware to the STBee F4mini:
 ~~~
-sudo dfu-util --alt 0 -D STBee_F4mini-20171101-v1.9.3.dfu -d 0483
+$ sudo dfu-util --alt 0 -D STBee_F4mini-20171101-v1.9.3.dfu -d 0483
 dfu-util 0.8
 
 Copyright 2005-2009 Weston Schmidt, Harald Welte and OpenMoko Inc.
