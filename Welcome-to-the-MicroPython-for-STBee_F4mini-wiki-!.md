@@ -10,7 +10,7 @@ Now connect the STBee F4mini to your computer via USB.
 
 ## Flashing
 First, install dfu-util via your package manager.
-Then push "RST" switch.
+Then push "RST" switch on the board.
 You can list all DFU-capable devices using the -l argument:
 ~~~
 $ sudo dfu-util -l
