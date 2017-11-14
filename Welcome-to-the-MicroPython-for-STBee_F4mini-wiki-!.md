@@ -61,7 +61,7 @@ Download	[=========================] 100%       297700 bytes
 Download done.
 done parsing DfuSe file
 ~~~
-After the the program finished, disconnect the STBee F4mini from USB and remove the jumper plug
+After the the program finished, disconnect the STBee F4mini from USB and remove the jumper plug.  
 Finaly connect the DFU jumper plug side "0".
 (If you don't connect jumper plug, the board boot from internal flash memory.)
 
