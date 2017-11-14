@@ -7,12 +7,12 @@ You can download the latest firmware from https://github.com/forester3/STBee_F4m
 
 ## Preparation
 First, disconnect everything from your STBee F4mini board, and disconnect DFU jumper plug, too.
-Then connect the DFU jumper plug side "1" to put the board into DFU (Device Firmware Update) mode.
+Then connect the DFU jumper plug side "**1**" to put the board into DFU (Device Firmware Update) mode.
 Now connect the STBee F4mini to your computer via USB.
 
 ## Flashing
 First, install dfu-util via your package manager.
-Then push "RST" switch on the board.
+Then push "**RST**" switch on the board.
 You can list all DFU-capable devices using the -l argument:
 ~~~
 $ sudo dfu-util -l
@@ -64,7 +64,7 @@ Download done.
 done parsing DfuSe file
 ~~~
 After the the program finished, disconnect the STBee F4mini from USB and remove the jumper plug.  
-Finaly connect the DFU jumper plug side "0".
+Finaly connect the DFU jumper plug side "**0**".
 (If you don't connect jumper plug, the board boot from internal flash memory.)
 
 ## Firmware version
